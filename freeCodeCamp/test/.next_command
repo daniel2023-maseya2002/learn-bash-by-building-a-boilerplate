@@ -36,3 +36,32 @@ __vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
 trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello terminal
+pwd
+ls --color=auto
+mkdir boilerplate
+alias
+cd boilerplate
+touch index.html
+ls --color=auto
+nano index.html
+cat index.html
+touch style.css
+ls --color=auto
+nano style.css
+cat style.css
+nano index.html
+cat index.html
+nano index.html
+cat index.html
+touch script.js
+nano script.js
+nano index.html
+cat index.html
+node ./script.js
+touch README.md
+ls --color=auto
+nano ./README.md
+cat ./README.md
+mv ./README.md docs.md
+cp ./index.html backup.html
+rm ./backup.html
